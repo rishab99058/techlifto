@@ -10,7 +10,7 @@ export default function Header() {
         <div className="flex justify-between items-center py-4">
           <div className="flex items-center space-x-2">
             {/* <div className="bg-gradient-to-r from-green-600 to-lime-500 p-1 rounded-lg"> */}
-              <img src='src/images/techlifto.jpg' className='w-10 h-10'></img>
+              <img src='https://res.cloudinary.com/ddyfpjq8w/image/upload/v1755279902/TechLifto_logo_oppga7.png' className='w-10 h-10'></img>
             {/* </div> */}
             <span className="text-2xl font-bold text-green-800">TechLifto</span>
           </div>

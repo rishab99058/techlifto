@@ -9,9 +9,7 @@ export default function Footer() {
           {/* Company Info */}
           <div className="space-y-6">
             <div className="flex items-center space-x-2">
-              
-                <img src='src/images/techlifto.jpg' className='w-10 h-10'></img>
-            
+               <img src='https://res.cloudinary.com/ddyfpjq8w/image/upload/v1755279902/TechLifto_logo_oppga7.png' className='w-10 h-10'></img>
               <span className="text-2xl font-bold text-white">TechLifto</span>
             </div>
             <p className="text-gray-400 leading-relaxed">
